@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "libsass-3.6.6.tar.gz",
+      "gost12": "61dffc553d9b90b3524adf1d337a952951d242dece3fdf9da146a42a555c7f08",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "libsass-3.6.6.tar.gz",
+      "remote_url": "https://github.com/sass/libsass/archive/3.6.6/libsass-3.6.6.tar.gz",
+      "sha256": "11f0bb3709a4f20285507419d7618f3877a425c0131ea8df40fe6196129df15d",
+      "size": 342625,
+      "token": "https://github.com/sass/libsass/archive/3.6.6/libsass-3.6.6.tar.gz",
+      "wanted": "libsass-3.6.6.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "libsass",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "3.6.6-1",
+    "name": "libsass",
+    "release": "1",
+    "version": "3.6.6"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "libsass.spec",
+    "gost12": "42428e00852e5aa3784916115347f39aad48c08e2eec477df68b04b1adce5dd7",
+    "preprocessed_sha256": "cfb5db6d0fb39834390fb51a32a22f7291e50c46f56b5e021b52c962b03b1c69",
+    "sha256": "8aeb475d8dcdf70c6a6ace26218803ac1ec22155eefba7c18dcf3b936bf6f3ad"
+  }
+}

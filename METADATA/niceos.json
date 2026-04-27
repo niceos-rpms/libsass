@@ -1,0 +1,109 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:sass:libsass:*:*:*:*:*:*:*:*",
+      "reason": "github sass/libsass"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:libsass:libsass:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "autoconf",
+      "automake",
+      "gcc-c++",
+      "libtool",
+      "make"
+    ],
+    "Requires": [
+      "libsass(x86-64) = 3.6.6-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/libsass@3.6.6-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "037f4f54344c895fae900860a31ac15bb46c56c702e45330b180b3d508c4b0d9",
+  "metadata_format": 2,
+  "package_dir": "libsass",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/libsass.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "libsass-3.6.6.tar.gz",
+        "gost12": "61dffc553d9b90b3524adf1d337a952951d242dece3fdf9da146a42a555c7f08",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "libsass-3.6.6.tar.gz",
+        "remote_url": "https://github.com/sass/libsass/archive/3.6.6/libsass-3.6.6.tar.gz",
+        "sha256": "11f0bb3709a4f20285507419d7618f3877a425c0131ea8df40fe6196129df15d",
+        "size": 342625,
+        "token": "https://github.com/sass/libsass/archive/3.6.6/libsass-3.6.6.tar.gz",
+        "wanted": "libsass-3.6.6.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "3.6.6-1",
+    "gost12": "42428e00852e5aa3784916115347f39aad48c08e2eec477df68b04b1adce5dd7",
+    "license": "MIT AND BSL-1.0",
+    "name_tag": "libsass",
+    "preprocessed_sha256": "cfb5db6d0fb39834390fb51a32a22f7291e50c46f56b5e021b52c962b03b1c69",
+    "release": "1",
+    "sha256": "8aeb475d8dcdf70c6a6ace26218803ac1ec22155eefba7c18dcf3b936bf6f3ad",
+    "summary": "C/C++ port of the Sass CSS precompiler",
+    "url": "https://sass-lang.com/libsass",
+    "version": "3.6.6"
+  },
+  "upstream_hints": {
+    "github": [
+      "sass/libsass"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com",
+      "sass-lang.com"
+    ]
+  }
+}

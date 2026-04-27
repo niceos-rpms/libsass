@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://sass-lang.com/libsass"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT AND BSL-1.0"
+          }
+        }
+      ],
+      "name": "libsass",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libsass"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.6.6-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "8aeb475d8dcdf70c6a6ace26218803ac1ec22155eefba7c18dcf3b936bf6f3ad"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "037f4f54344c895fae900860a31ac15bb46c56c702e45330b180b3d508c4b0d9"
+        }
+      ],
+      "purl": "pkg:rpm/libsass@3.6.6-1",
+      "type": "library",
+      "version": "3.6.6-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "11f0bb3709a4f20285507419d7618f3877a425c0131ea8df40fe6196129df15d"
+        }
+      ],
+      "name": "libsass-3.6.6.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/sass/libsass/archive/3.6.6/libsass-3.6.6.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libsass-3.6.6.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://sass-lang.com/libsass"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT AND BSL-1.0"
+          }
+        }
+      ],
+      "name": "libsass",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libsass"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.6.6-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "8aeb475d8dcdf70c6a6ace26218803ac1ec22155eefba7c18dcf3b936bf6f3ad"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "037f4f54344c895fae900860a31ac15bb46c56c702e45330b180b3d508c4b0d9"
+        }
+      ],
+      "purl": "pkg:rpm/libsass@3.6.6-1",
+      "type": "library",
+      "version": "3.6.6-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
